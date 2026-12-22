@@ -102,7 +102,7 @@
     "@vaadin/vertical-layout": "23.0.0-beta3",
     "@vaadin/virtual-list": "23.0.0-beta3",
     "@vaadin/board": "23.0.0-beta3",
-    "@vaadin/charts": "23.0.0-beta3",
+    "@vaadin/charts": "23.6.7",
     "@vaadin/confirm-dialog": "23.0.0-beta3",
     "@vaadin/cookie-consent": "23.0.0-beta3",
     "@vaadin/crud": "23.0.0-beta3",

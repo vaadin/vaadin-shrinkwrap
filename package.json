@@ -76,5 +76,9 @@
     "components",
     "webcomponents",
     "web-components"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vaadin/vaadin-shrinkwrap.git"
+  }
 }
